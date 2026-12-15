@@ -1,0 +1,355 @@
+
+/* =================================
+   CONTACT PAGE — HERO
+================================= */
+
+.contact-page-hero {
+    min-height: 90vh;
+    padding: 145px 8% 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contact-page-top,
+.contact-details-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: var(--bronze);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.contact-page-content {
+    max-width: 1100px;
+    width: 100%;
+    margin: 90px auto;
+}
+
+.contact-page-eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--bronze);
+}
+
+.contact-page-title {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(70px, 13vw, 165px);
+    line-height: 0.85;
+    letter-spacing: -9px;
+    margin: 35px 0;
+}
+
+.contact-page-title em,
+.contact-detail-intro h2 em {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    color: var(--bronze);
+}
+
+.contact-page-description {
+    max-width: 430px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.contact-email-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 45px;
+    padding: 17px 23px;
+    border: 1px solid var(--bronze);
+    color: var(--bronze);
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: background 0.35s, color 0.35s, gap 0.35s;
+}
+
+.contact-email-button:hover {
+    background: var(--bronze);
+    color: #0b0b0d;
+    gap: 65px;
+}
+
+.contact-page-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: var(--text-secondary);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* =================================
+   CONTACT DETAILS
+================================= */
+
+.contact-details-section {
+    padding: 110px 8% 140px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.contact-details-label {
+    margin-bottom: 100px;
+}
+
+.contact-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: start;
+}
+
+.contact-detail-intro h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(42px, 6vw, 80px);
+    line-height: 0.95;
+    letter-spacing: -4px;
+    margin-top: 35px;
+}
+
+.contact-detail-intro h2 em {
+    display: inline-block;
+}
+
+.contact-social-list {
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.contact-social-item {
+    display: grid;
+    grid-template-columns: 35px 1fr 25px;
+    align-items: center;
+    gap: 15px;
+    padding: 27px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    transition: padding 0.35s ease, color 0.35s ease;
+}
+
+.contact-social-item:hover {
+    padding-left: 12px;
+}
+
+.contact-social-item > span:first-child {
+    font-size: 9px;
+    color: var(--bronze);
+}
+
+.contact-social-item small {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.contact-social-item h3 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.social-arrow {
+    color: var(--bronze);
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.contact-social-item:hover .social-arrow {
+    transform: translate(4px, -4px);
+}
+
+
+/* =================================
+   FINAL MESSAGE
+================================= */
+
+.contact-final {
+    padding: 130px 8% 150px;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.contact-final h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(75px, 14vw, 175px);
+    line-height: 0.85;
+    letter-spacing: -9px;
+    margin: 55px 0;
+}
+
+.contact-final h2 span {
+    color: var(--bronze);
+}
+
+.contact-home-link {
+    display: inline-block;
+    color: var(--bronze);
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--bronze);
+    transition: letter-spacing 0.3s;
+}
+
+.contact-home-link:hover {
+    letter-spacing: 3px;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .contact-details-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .contact-details-label {
+        margin-bottom: 65px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .contact-page-hero {
+        min-height: 80vh;
+        padding: 120px 6% 45px;
+    }
+
+    .contact-page-top,
+    .contact-details-label {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .contact-page-title {
+        font-size: clamp(60px, 15vw, 95px);
+        letter-spacing: -5px;
+    }
+
+    .contact-page-bottom {
+        flex-direction: column;
+        font-size: 8px;
+    }
+
+    .contact-details-section {
+        padding: 80px 6% 100px;
+    }
+
+    .contact-detail-intro h2 {
+        letter-spacing: -2px;
+    }
+
+    .contact-final {
+        padding: 100px 6%;
+    }
+
+    .contact-final h2 {
+        letter-spacing: -5px;
+    }
+
+}
+
+
+/* =================================
+   ABOUT PAGE — NAV STATUS
+================================= */
+
+.nav-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    min-width: 7px;
+    border-radius: 50%;
+    background: #a5bd91;
+    box-shadow: 0 0 10px rgba(165, 189, 145, 0.6);
+}
+
+
+/* =================================
+   ABOUT PAGE — FOOTER
+================================= */
+
+.portfolio-footer {
+    width: 100%;
+    padding: 35px 8%;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: transparent;
+}
+
+.portfolio-footer .logo {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.portfolio-footer .logo span {
+    color: var(--bronze);
+    font-size: 12px;
+    vertical-align: top;
+}
+
+.portfolio-footer p,
+.portfolio-footer > a:last-child {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: var(--text-secondary);
+}
+
+.portfolio-footer > a:last-child {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.portfolio-footer > a:last-child:hover {
+    color: var(--bronze);
+}
+
+
+/* MOBILE FOOTER */
+
+@media (max-width: 600px) {
+    .portfolio-footer {
+        padding: 30px 6%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .portfolio-footer p {
+        order: 3;
+        width: 100%;
+        text-align: center;
+    }
+
+    .portfolio-footer > a:last-child {
+        margin-left: auto;
+    }
+
+    .nav-status {
+        display: none;
+    }
+}

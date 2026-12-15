@@ -1,0 +1,487 @@
+
+/* =================================
+   AARNA — RESPONSIVE DESIGN
+================================= */
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .availability {
+        display: none;
+    }
+
+    .hero {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .hero-name {
+        font-size: clamp(90px, 17vw, 170px);
+    }
+
+    .hero-bottom {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .explore-link {
+        grid-column: 2;
+    }
+
+    .section {
+        padding: 110px 7%;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    html {
+        scroll-padding-top: 65px;
+    }
+
+    .navbar {
+        min-height: 70px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 8px;
+        letter-spacing: 0.4px;
+    }
+
+    .nav-links a:nth-child(3) {
+        display: none;
+    }
+
+    .hero {
+        min-height: calc(90svh - 70px);
+        padding: 25px 5%;
+    }
+
+    .hero-topline,
+    .hero-label {
+        font-size: 8px;
+        letter-spacing: 0.8px;
+    }
+
+    .hero-name {
+        font-size: clamp(65px, 15.5vw, 110px);
+        letter-spacing: -0.105em;
+    }
+
+    .name-stage {
+        perspective: none;
+    }
+
+    .hero-bottom {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-top: 35px;
+    }
+
+    .hero-description {
+        font-size: 22px;
+    }
+
+    .hero-intro {
+        font-size: 12px;
+    }
+
+    .explore-link {
+        grid-column: auto;
+        justify-self: start;
+    }
+
+    .hero-index {
+        display: none;
+    }
+
+    .section {
+        padding: 85px 6%;
+    }
+
+    .section-label {
+        margin-bottom: 35px;
+        font-size: 9px;
+    }
+
+    .section h2 {
+        font-size: clamp(40px, 10vw, 65px);
+    }
+
+    .about > p,
+    .experiments > p {
+        margin-top: 30px;
+        font-size: 13px;
+    }
+
+    .project-placeholder {
+        min-height: 200px;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .contact {
+        min-height: 60vh;
+    }
+
+    .footer {
+        padding: 25px 5%;
+        flex-wrap: wrap;
+        font-size: 8px;
+    }
+
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 380px) {
+
+    .nav-links {
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 7px;
+    }
+
+    .hero-name {
+        font-size: 15vw;
+    }
+
+    .hero-topline,
+    .hero-label {
+        font-size: 7px;
+    }
+
+}
+
+/* ABOUT RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .about-heading {
+        position: relative;
+        top: auto;
+    }
+
+    .about-heading h2 {
+        font-size: clamp(60px, 11vw, 95px);
+    }
+
+    .about-content {
+        max-width: 600px;
+        margin-left: auto;
+    }
+
+    .about-bottom {
+        margin-top: 75px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .about-layout {
+        gap: 40px;
+    }
+
+    .about-heading h2 {
+        font-size: clamp(52px, 12vw, 75px);
+    }
+
+    .about-art {
+        aspect-ratio: 1;
+    }
+
+    .about-copy {
+        padding: 30px 0 0;
+    }
+
+    .about-description {
+        font-size: 13px;
+    }
+
+    .about-bottom {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        margin-top: 55px;
+    }
+
+}
+
+/* WORK SECTION RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .work-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        margin: 50px 0;
+    }
+
+    .work-intro {
+        max-width: 420px;
+    }
+
+    .work-grid {
+        gap: 55px 18px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .work-header h2 {
+        font-size: clamp(55px, 12vw, 75px);
+    }
+
+    .work-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .project-one {
+        grid-column: auto;
+    }
+
+    .project-one .project-visual {
+        aspect-ratio: 1.2 / 1;
+    }
+
+    .project-visual {
+        aspect-ratio: 1.15 / 1;
+    }
+
+    .visual-top {
+        top: 15px;
+        left: 15px;
+        right: 15px;
+        font-size: 7px;
+    }
+
+    .browser-window {
+        width: 75%;
+    }
+
+    .code-art {
+        width: 85%;
+    }
+
+    .experiment-art {
+        transform: scale(0.85);
+    }
+
+    .project-info h3 {
+        font-size: 23px;
+    }
+
+    .project-info p {
+        font-size: 11px;
+    }
+
+    .work-footer {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 65px;
+    }
+
+}
+
+/* EXPERIMENTS RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .experiment-header {
+        margin: 55px 0 65px;
+    }
+
+    .experiment-header p {
+        position: static;
+        margin-top: 30px;
+    }
+
+    .playground-art {
+        min-height: 380px;
+    }
+
+    .experiment-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .experiment-card:last-child {
+        grid-column: 1 / 3;
+    }
+
+    .experiment-card:last-child .experiment-tile {
+        min-height: 300px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .experiment-header h2 {
+        font-size: clamp(65px, 14vw, 95px);
+    }
+
+    .playground-art {
+        min-height: 300px;
+    }
+
+    .play-orbit.orbit-one {
+        width: 75%;
+    }
+
+    .play-orbit.orbit-two {
+        width: 85%;
+    }
+
+    .experiment-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .experiment-card:last-child {
+        grid-column: auto;
+    }
+
+    .experiment-tile {
+        min-height: 290px;
+    }
+
+    .experiment-ending {
+        margin-top: 85px;
+    }
+
+    .ending-star {
+        right: 5%;
+        font-size: 30px;
+    }
+
+}
+
+/* CONTACT RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .contact-main {
+        min-height: 520px;
+    }
+
+    .contact-orbit-art {
+        width: 320px;
+        height: 320px;
+        right: -5%;
+        opacity: 0.75;
+    }
+
+    .contact-heading h2 {
+        font-size: clamp(80px, 12vw, 125px);
+    }
+
+    .contact-message {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .contact-links {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-link-heading {
+        grid-column: 1 / 3;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .contact-top {
+        font-size: 7px;
+    }
+
+    .contact-main {
+        min-height: 490px;
+        align-items: flex-start;
+        padding-top: 55px;
+    }
+
+    .contact-heading h2 {
+        font-size: clamp(68px, 13vw, 90px);
+    }
+
+    .contact-orbit-art {
+        width: 240px;
+        height: 240px;
+        top: auto;
+        bottom: 0;
+        right: -35px;
+        transform: none;
+        opacity: 0.55;
+    }
+
+    .contact-sphere {
+        width: 85px;
+        height: 85px;
+    }
+
+    .contact-art-label {
+        font-size: 6px;
+    }
+
+    .contact-message {
+        padding: 35px 0;
+        gap: 30px;
+    }
+
+    .contact-email {
+        gap: 30px;
+    }
+
+    .contact-links {
+        gap: 25px 18px;
+        padding: 35px 0 50px;
+    }
+
+    .portfolio-footer {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-center {
+        display: none;
+    }
+
+    .footer-bottom {
+        grid-column: 1 / 3;
+        flex-wrap: wrap;
+        font-size: 7px;
+    }
+
+}
