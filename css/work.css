@@ -87,29 +87,70 @@
     margin-bottom: 115px;
 }
 
+.work-project:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   PROJECT VISUALS
+================================= */
+
 .project-visual {
-    min-height: 480px;
+    min-height: 500px;
     position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
     isolation: isolate;
+    text-decoration: none;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.project-visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    pointer-events: none;
+}
+
+.project-visual:hover::before {
+    opacity: 1;
 }
 
 .project-visual-one {
     background:
-        radial-gradient(ellipse at 50% 50%, #54412c 0%, #29211c 35%, #151416 75%);
+        radial-gradient(ellipse at 50% 50%, #59432e 0%, #30251e 40%, #151416 85%);
+}
+
+.project-visual-one::before {
+    background:
+        radial-gradient(circle at 50% 50%, rgba(205,158,105,0.2), transparent 65%);
 }
 
 .project-visual-two {
     background:
-        radial-gradient(ellipse at 50% 50%, #483b4d 0%, #25202a 40%, #111113 80%);
+        radial-gradient(ellipse at 50% 50%, #42364c 0%, #26202d 45%, #111113 85%);
+}
+
+.project-visual-two::before {
+    background:
+        radial-gradient(circle at 50% 50%, rgba(165,130,190,0.18), transparent 65%);
 }
 
 .project-visual-three {
     background:
-        radial-gradient(ellipse at 50% 50%, #334447 0%, #202729 40%, #111314 80%);
+        radial-gradient(ellipse at 50% 50%, #33494a 0%, #202a2b 45%, #111314 85%);
+}
+
+.project-visual-three::before {
+    background:
+        radial-gradient(circle at 50% 50%, rgba(125,180,175,0.17), transparent 65%);
 }
 
 .project-number {
@@ -125,58 +166,307 @@
     position: absolute;
     bottom: 25px;
     right: 30px;
-    color: rgba(255,255,255,0.65);
+    color: rgba(255,255,255,0.7);
     font-size: 9px;
     letter-spacing: 2px;
+    transition: color 0.3s ease;
 }
 
-.project-art {
-    width: 65%;
-    min-height: 310px;
-    padding: 40px;
-    border: 1px solid rgba(255,255,255,0.25);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    position: relative;
-    transition: transform 0.7s cubic-bezier(.2,.8,.2,1);
-}
-
-.work-project:hover .project-art {
-    transform: scale(1.035) rotate(-1deg);
-}
-
-.project-art > span {
-    font-size: 10px;
-    letter-spacing: 3px;
+.project-visual:hover .project-view {
     color: var(--bronze);
 }
 
-.project-art h2 {
-    font-family: "Space Grotesk", sans-serif;
-    font-size: clamp(38px, 7vw, 85px);
-    line-height: 0.9;
-    letter-spacing: -4px;
-    margin: 25px 0;
+
+/* =================================
+   COMMON PROJECT ART
+================================= */
+
+.project-art {
+    width: 68%;
+    min-height: 340px;
+    padding: 40px;
+    border: 1px solid rgba(255,255,255,0.22);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.7s cubic-bezier(.2,.8,.2,1);
+    overflow: hidden;
 }
 
-.project-art p {
+.work-project:hover .project-art {
+    transform: scale(1.025);
+}
+
+.project-art-label {
+    position: absolute;
+    top: 25px;
+    left: 30px;
     font-size: 9px;
     letter-spacing: 2px;
-    color: rgba(255,255,255,0.65);
+    color: var(--bronze);
 }
 
 .project-art-one {
-    background: linear-gradient(140deg, rgba(190,145,91,0.13), rgba(10,10,10,0.1));
+    background: linear-gradient(
+        140deg,
+        rgba(190,145,91,0.14),
+        rgba(10,10,10,0.12)
+    );
 }
+
+
+/* =================================
+   01 — DIAMOND KITCHEN
+================================= */
+
+.kitchen-art-content {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.kitchen-symbol {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    border: 1px solid rgba(220,180,130,0.7);
+    border-radius: 50%;
+    color: #d6b48b;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.kitchen-art-content h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(50px, 8vw, 100px);
+    line-height: 0.78;
+    letter-spacing: 1px;
+    font-weight: 500;
+    color: #f2dfc4;
+    margin: 0 0 25px;
+}
+
+.kitchen-art-content p {
+    font-size: 9px;
+    line-height: 1.8;
+    letter-spacing: 3px;
+    color: rgba(245,226,200,0.7);
+}
+
+.kitchen-art-bottom,
+.student-art-bottom,
+.nexus-art-bottom {
+    position: absolute;
+    bottom: 24px;
+    left: 30px;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.55);
+}
+
+
+/* =================================
+   02 — STUDENT MANAGEMENT SYSTEM
+================================= */
 
 .project-art-two {
-    background: linear-gradient(140deg, rgba(160,130,170,0.13), rgba(10,10,10,0.1));
+    background: linear-gradient(
+        140deg,
+        rgba(160,130,190,0.14),
+        rgba(10,10,10,0.15)
+    );
 }
 
-.project-art-three {
-    background: linear-gradient(140deg, rgba(120,160,160,0.13), rgba(10,10,10,0.1));
+.student-art-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 25px 0;
 }
+
+.student-art-content > h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(30px, 5vw, 62px);
+    line-height: 0.95;
+    letter-spacing: -3px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.student-art-content > h2 em {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    color: #bd9acb;
+}
+
+.student-window {
+    width: 55%;
+    max-width: 370px;
+    background: #17151c;
+    border: 1px solid rgba(190,160,210,0.3);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+}
+
+.window-top {
+    height: 38px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.window-top > span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #a68aaf;
+}
+
+.window-top p {
+    margin-left: 10px;
+    font-size: 8px;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.55);
+}
+
+.code-lines {
+    padding: 20px 15px;
+}
+
+.code-lines p {
+    font-family: monospace;
+    font-size: clamp(8px, 1vw, 11px);
+    line-height: 2.2;
+    white-space: nowrap;
+    color: #ded4e5;
+}
+
+.code-lines p span {
+    display: inline-block;
+    width: 24px;
+    color: #9278a0;
+}
+
+
+/* =================================
+   03 — NEXUS FINANCE
+================================= */
+
+.project-art-three {
+    background: linear-gradient(
+        140deg,
+        rgba(110,165,165,0.14),
+        rgba(10,10,10,0.12)
+    );
+}
+
+.nexus-art-content {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    background: rgba(8,15,20,0.72);
+    border: 1px solid rgba(160,205,200,0.2);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+}
+
+.nexus-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nexus-heading span:first-child {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #b2d1ca;
+}
+
+.nexus-heading span:last-child {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+    color: rgba(255,255,255,0.45);
+}
+
+.nexus-balance {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 25px 0;
+}
+
+.nexus-balance span,
+.nexus-stats span {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    color: rgba(255,255,255,0.5);
+}
+
+.nexus-balance strong {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(28px, 4vw, 43px);
+    font-weight: 500;
+    color: #e2eee9;
+}
+
+.nexus-balance small {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+    color: #9bb9af;
+}
+
+.nexus-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.nexus-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 13px;
+    background: rgba(255,255,255,0.04);
+}
+
+.nexus-stats strong {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 16px;
+    color: #d5e5df;
+    font-weight: 500;
+}
+
+.nexus-chart {
+    height: 55px;
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    padding: 15px 5px 0;
+}
+
+.nexus-chart span {
+    flex: 1;
+    background: linear-gradient(to top, #557e78, #9bbcb0);
+    opacity: 0.8;
+    border-radius: 2px 2px 0 0;
+}
+
+.nexus-chart span:nth-child(1) { height: 35%; }
+.nexus-chart span:nth-child(2) { height: 65%; }
+.nexus-chart span:nth-child(3) { height: 45%; }
+.nexus-chart span:nth-child(4) { height: 85%; }
+.nexus-chart span:nth-child(5) { height: 55%; }
+.nexus-chart span:nth-child(6) { height: 100%; }
+.nexus-chart span:nth-child(7) { height: 75%; }
 
 
 /* =================================
@@ -189,6 +479,10 @@
     align-items: flex-end;
     gap: 40px;
     padding: 30px 0 0;
+}
+
+.project-description {
+    flex: 1;
 }
 
 .project-category {
@@ -211,12 +505,43 @@
     line-height: 1.9;
 }
 
+
+/* PROJECT LINKS */
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 22px;
+}
+
+.project-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--bronze);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    padding-bottom: 7px;
+    border-bottom: 1px solid rgba(190,145,91,0.5);
+    transition: gap 0.3s ease, border-color 0.3s ease;
+}
+
+.project-links a:hover {
+    gap: 15px;
+    border-color: var(--bronze);
+}
+
+
+/* TECHNOLOGY TAGS */
+
 .project-meta {
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-end;
     gap: 9px;
-    max-width: 260px;
+    max-width: 280px;
 }
 
 .project-meta span {
@@ -260,6 +585,7 @@
     letter-spacing: 2px;
     padding-bottom: 12px;
     border-bottom: 1px solid var(--bronze);
+    text-decoration: none;
     transition: gap 0.3s;
 }
 
@@ -269,7 +595,7 @@
 
 
 /* =================================
-   RESPONSIVE
+   RESPONSIVE — TABLET
 ================================= */
 
 @media (max-width: 900px) {
@@ -285,14 +611,23 @@
     }
 
     .project-visual {
-        min-height: 380px;
+        min-height: 420px;
     }
 
     .project-art {
-        width: 80%;
+        width: 82%;
+    }
+
+    .student-art-content {
+        gap: 20px;
     }
 
 }
+
+
+/* =================================
+   RESPONSIVE — MOBILE
+================================= */
 
 @media (max-width: 600px) {
 
@@ -322,22 +657,109 @@
         padding: 70px 6% 90px;
     }
 
+    .projects-section-heading {
+        margin-bottom: 50px;
+    }
+
+    .work-project {
+        margin-bottom: 85px;
+    }
+
     .project-visual {
-        min-height: 300px;
+        min-height: 340px;
+    }
+
+    .project-number {
+        top: 17px;
+        left: 17px;
+    }
+
+    .project-view {
+        bottom: 17px;
+        right: 17px;
+        font-size: 8px;
     }
 
     .project-art {
-        width: 85%;
-        min-height: 220px;
-        padding: 20px;
+        width: 88%;
+        min-height: 245px;
+        padding: 18px;
     }
 
-    .project-art h2 {
-        letter-spacing: -2px;
+    .project-art-label {
+        top: 17px;
+        left: 18px;
+        font-size: 7px;
+    }
+
+    .kitchen-art-content h2 {
+        font-size: clamp(48px, 13vw, 70px);
+    }
+
+    .student-art-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .student-window {
+        width: 100%;
+        max-width: none;
+    }
+
+    .student-art-content > h2 {
+        font-size: 38px;
+        text-align: center;
+    }
+
+    .code-lines {
+        padding: 12px;
+    }
+
+    .nexus-art-content {
+        padding: 15px;
+    }
+
+    .nexus-balance {
+        padding: 18px 0;
+    }
+
+    .nexus-balance strong {
+        font-size: 29px;
+    }
+
+    .nexus-stats strong {
+        font-size: 13px;
+    }
+
+    .project-info {
+        padding-top: 24px;
+        gap: 25px;
     }
 
     .project-info h2 {
         font-size: 25px;
+    }
+
+    .project-info p {
+        font-size: 12px;
+    }
+
+    .project-links {
+        gap: 18px;
+    }
+
+    .project-links a {
+        font-size: 8px;
+    }
+
+    .project-meta {
+        gap: 7px;
+    }
+
+    .project-meta span {
+        padding: 8px 10px;
+        font-size: 8px;
     }
 
     .work-closing {
@@ -350,96 +772,102 @@
 
 }
 
-/* =================================
-   ABOUT PAGE — NAV STATUS
-================================= */
-
-.nav-status {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    font-size: 10px;
-    letter-spacing: 1px;
-    color: var(--text-secondary);
-    white-space: nowrap;
-}
-
-.status-dot {
-    width: 7px;
-    height: 7px;
-    min-width: 7px;
-    border-radius: 50%;
-    background: #a5bd91;
-    box-shadow: 0 0 10px rgba(165, 189, 145, 0.6);
-}
-
 
 /* =================================
-   ABOUT PAGE — FOOTER
+   REDUCED MOTION
 ================================= */
 
-.portfolio-footer {
-    width: 100%;
-    padding: 35px 8%;
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 25px;
-    background: transparent;
+@media (prefers-reduced-motion: reduce) {
+
+    .project-art,
+    .project-visual::before,
+    .project-links a,
+    .work-contact-link {
+        transition: none;
+    }
+
 }
 
-.portfolio-footer .logo {
-    font-family: "Space Grotesk", sans-serif;
-    font-size: 25px;
-    font-weight: 700;
-    color: var(--text-primary);
-    text-decoration: none;
-}
-
-.portfolio-footer .logo span {
-    color: var(--bronze);
-    font-size: 12px;
-    vertical-align: top;
-}
-
-.portfolio-footer p,
-.portfolio-footer > a:last-child {
-    font-size: 9px;
-    letter-spacing: 1.5px;
-    color: var(--text-secondary);
-}
-
-.portfolio-footer > a:last-child {
-    text-decoration: none;
-    transition: color 0.3s ease;
-}
-
-.portfolio-footer > a:last-child:hover {
-    color: var(--bronze);
-}
-
-
-/* MOBILE FOOTER */
+/* =================================
+   EXTRA MOBILE RESPONSIVENESS
+================================= */
 
 @media (max-width: 600px) {
-    .portfolio-footer {
-        padding: 30px 6%;
+
+    .work-main-title {
+        letter-spacing: -4px;
+        overflow-wrap: anywhere;
+    }
+
+    .work-hero-top,
+    .projects-section-heading {
         flex-wrap: wrap;
-        gap: 20px;
     }
 
-    .portfolio-footer p {
-        order: 3;
+    .project-visual {
+        min-height: 300px;
+    }
+
+    .project-art {
+        width: 94%;
+        padding: 16px;
+    }
+
+    .student-art-content > h2 {
+        font-size: clamp(29px, 9vw, 38px);
+    }
+
+    .nexus-art-content {
         width: 100%;
-        text-align: center;
     }
 
-    .portfolio-footer > a:last-child {
-        margin-left: auto;
+    .project-info {
+        align-items: flex-start;
     }
 
-    .nav-status {
-        display: none;
+    .project-meta {
+        justify-content: flex-start;
+    }
+
+    .work-closing h2 {
+        font-size: clamp(65px, 16vw, 100px);
+        letter-spacing: -4px;
+    }
+
+    .kitchen-art-bottom,
+    .student-art-bottom,
+    .nexus-art-bottom {
+        left: 15px;
+        bottom: 15px;
+        font-size: 7px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .work-hero {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .work-main-title {
+        font-size: 62px;
+        letter-spacing: -4px;
+    }
+
+    .project-visual {
+        min-height: 270px;
+    }
+
+    .project-art {
+        width: 96%;
+    }
+
+    .nexus-stats {
+        gap: 8px;
+    }
+
+    .project-links {
+        gap: 14px;
     }
 }
